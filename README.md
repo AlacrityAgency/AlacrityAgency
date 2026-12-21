@@ -58,3 +58,13 @@ Institutional multi-asset portfolio construction separated cleanly from hard-gat
 | **Sokan Core** | Audit, runtime, and retrieval backbone with SHA-256 hash-chained `DecisionLog` and MCP server. | `273` Python modules, **`352/353` unit/offline tests passing**, `740`-value GPU/CPU float equivalence, `21/21` `pass@5` RAG probes. |
 
 <sub><b>Scope caveats:</b> FATMAN nominal Toman figures reflect historical Iranian multi-asset dynamics and do not guarantee future profit. LittleMan v2.2 is in Phase-1 / Paper Simulation Gate and guarantees zero financial return. More at <a href="https://www.alacrity.agency/#/products/alchimist">alacrity.agency/#/products/alchimist</a>.</sub>
+
+## Flagship Platforms
+
+| Platform | Stack & Status | Verified Benchmarks |
+| :--- | :--- | :--- |
+| **[Flux v0.7.0](https://github.com/AlacrityAgency/Flux)** | Open-source (`Apache-2.0`) agentic engineering & parallel multi-agent orchestrator (`Python 3.12 + FastAPI + Tree-sitter`). Read-only `Plan` vs. 1-click approved `Act`, self-healing verification, Shadow Git rollback. | 14-language PageRank AST `RepoMap`: `244,707 -> 1,824` tokens (**99.25% cut / 134.16x** in `9.49ms`). Surgical `<flux-edit>`: **179.4x faster** (`14,532 -> 81` output tokens). **100/100** paired-trial accuracy (`0.0%` FAR vs `38.75%` raw baseline). `363.8ms` rollback. |
+| **AGEIS v1.0.3 & Aegis-Care** | Contactless multimodal baseline-deviation desktop platform (Windows x64 Electron + frozen Python 3.12 + NVIDIA RTX GPU with auto-CPU failover). Dual-view 3D gait, `CHROM-rPPG`, vocal DSP, 7-page Persian operator console. | Delivered to a national public-sector organization (`1404 / 2025`): `311 MB` SHA-256 installer, `39` automated tests, zero raw audio/video stored in normal capture, Windows DACL, mutual HMAC IPC. *Not a lie, intent, or contraband detector; 100% operator decision.* |
+| **Relocate v1.0.0** | Real-time spatial dispatch & ACID double-entry financial settlement monolith (`Node.js 22 + ACID SQLite WAL`). `<90s` intake, 10-state Mission FSM with 4-digit customer PIN, unbuffered SSE tracking. | 5-factor live-traffic ETA dispatch (`5km` to `25km`, 7 eligibility gates), `Sum(Debits) == Sum(Credits)` kernel invariant, ZarinPal v4, `<3s` Kavenegar OTP, **`52` OpenAPI 3.0 endpoints**, `6` responsive web consoles. |
+
+Explore the full [24-item Enterprise, AI R&D & Industry Capability Catalog](https://www.alacrity.agency/#/catalog) or inspect all platform details at [alacrity.agency/#/products](https://www.alacrity.agency/#/products).
