@@ -68,3 +68,17 @@ Institutional multi-asset portfolio construction separated cleanly from hard-gat
 | **Relocate v1.0.0** | Real-time spatial dispatch & ACID double-entry financial settlement monolith (`Node.js 22 + ACID SQLite WAL`). `<90s` intake, 10-state Mission FSM with 4-digit customer PIN, unbuffered SSE tracking. | 5-factor live-traffic ETA dispatch (`5km` to `25km`, 7 eligibility gates), `Sum(Debits) == Sum(Credits)` kernel invariant, ZarinPal v4, `<3s` Kavenegar OTP, **`52` OpenAPI 3.0 endpoints**, `6` responsive web consoles. |
 
 Explore the full [24-item Enterprise, AI R&D & Industry Capability Catalog](https://www.alacrity.agency/#/catalog) or inspect all platform details at [alacrity.agency/#/products](https://www.alacrity.agency/#/products).
+
+## How We Build & Ownership Guarantee
+
+| Step | Phase | Focus | Typical Duration |
+| :--- | :--- | :--- | :--- |
+| `01` | **Discover** | Map existing operations, data flows, security boundaries, and constraints | 1 to 3 weeks |
+| `02` | **Design** | Target architecture, transition plan, Capability Fit Gate, and decision records | 2 to 4 weeks |
+| `03` | **Build** | Engineer modules in isolated sandboxes with automated test suites | 6 to 16 weeks |
+| `04` | **Integrate** | Connect alongside live systems with parity checks and instant rollback | 2 to 5 weeks |
+| `05` | **Improve** | Measure latency, drift, accuracy, and operational outcomes in production | Ongoing |
+
+- **Mutual NDA & Capability Fit Gate:** Mutual NDA before repository or database access; explicit technical fit assessment in 3 to 5 business days before contract commitment.
+- **100% IP & Source Ownership:** Full code handover, Docker containers, automated tests, runbooks, and `364ms`-class shadow rollback paths with zero vendor lock-in.
+- **Decision Principles:** Deep work over visible busyness · Ownership over hand-offs · Evidence over hierarchy · AI executes repeatable work; humans keep judgment, accountability, and final authority.
