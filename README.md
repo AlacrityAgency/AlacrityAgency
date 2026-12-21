@@ -116,5 +116,5 @@ Tell us about the systems you run today and the bottleneck you want removed. We 
 <br>
 
 <p align="center">
-  <sub>Machine speed, human decision.<br>Client and proprietary product source code is kept in private repositories. &copy; 2026 Alacrity Agency &middot; <a href="https://www.alacrity.agency/">alacrity.agency</a></sub>
+  <sub>Machine speed, human decision. &middot; Persian (RTL) &amp; English (LTR)<br>Client and proprietary product source code is kept in private repositories. &copy; 2026 Alacrity Agency &middot; <a href="https://www.alacrity.agency/">www.alacrity.agency</a></sub>
 </p>
