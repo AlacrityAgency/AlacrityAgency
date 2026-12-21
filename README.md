@@ -102,6 +102,15 @@ Explore the full [24-item Enterprise, AI R&D & Industry Capability Catalog](http
 | **[kalam-torob](https://github.com/AlacrityAgency/kalam-torob)** | Shopping assistant UI, location-aware store recommendation, comparison, and PWA workflows. |
 | **[RadarBazi](https://github.com/AlacrityAgency/RadarBazi)** | Kotlin Android client repository. |
 
+## Leadership & Engineering Team
+
+| Name | Role | Profiles |
+| :--- | :--- | :--- |
+| **Danial Rahmani** | CEO & Product Architect | [GitHub](https://github.com/XioDr) · [LinkedIn](https://www.linkedin.com/in/danial-rahmani-823842305/) |
+| **Saeed Khosh Neshin** | Chief Technology Officer | [GitHub](https://github.com/saeedfx) · [LinkedIn](https://www.linkedin.com/in/saeed-khosh-neshin-bb41ab185/) |
+| **Mobina Vahid** | Chief Operating Officer | [LinkedIn](https://www.linkedin.com/in/mobina-vahid-03a4333a0/) |
+| **Ali Shahbakhti** | Lead Data Scientist | [LinkedIn](https://www.linkedin.com/in/alishahbakhti2000/) |
+
 ## Work With Us
 
 Tell us about the systems you run today and the bottleneck you want removed. We reply within two working days.
