@@ -82,3 +82,39 @@ Explore the full [24-item Enterprise, AI R&D & Industry Capability Catalog](http
 - **Mutual NDA & Capability Fit Gate:** Mutual NDA before repository or database access; explicit technical fit assessment in 3 to 5 business days before contract commitment.
 - **100% IP & Source Ownership:** Full code handover, Docker containers, automated tests, runbooks, and `364ms`-class shadow rollback paths with zero vendor lock-in.
 - **Decision Principles:** Deep work over visible busyness · Ownership over hand-offs · Evidence over hierarchy · AI executes repeatable work; humans keep judgment, accountability, and final authority.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+    <img src="assets/divider-dark.svg" alt="" width="100%">
+  </picture>
+</p>
+
+## Selected Public Repositories
+
+| Repository | Focus |
+| :--- | :--- |
+| **[Flux](https://github.com/AlacrityAgency/Flux)** | Open-source (`Apache-2.0`) agentic engineering engine (`Python`): Tree-sitter RepoMap, Plan/Act mode, self-healing loops, shadow Git checkpoints, parallel worktrees. |
+| **[flux_v2](https://github.com/AlacrityAgency/flux_v2)** | Three-stage Architect-Worker-Advisor workflow skill for Antigravity (`PowerShell`). |
+| **[alacrity-web3d-showcases](https://github.com/AlacrityAgency/alacrity-web3d-showcases)** | WebGL2 GLSL and editorial 3D portfolio showcases (`Atelier Vera` and `Kronos Motorwerk`). |
+| **[Shahin](https://github.com/AlacrityAgency/Shahin)** | Trading, fast order execution, and copy-trade terminal documentation. |
+| **[kalam-torob](https://github.com/AlacrityAgency/kalam-torob)** | Shopping assistant UI, location-aware store recommendation, comparison, and PWA workflows. |
+| **[RadarBazi](https://github.com/AlacrityAgency/RadarBazi)** | Kotlin Android client repository. |
+
+## Work With Us
+
+Tell us about the systems you run today and the bottleneck you want removed. We reply within two working days.
+
+- **Website:** [www.alacrity.agency](https://www.alacrity.agency/)
+- **Projects & Partnerships:** [alacrity@alacrity.agency](mailto:alacrity@alacrity.agency)
+- **General Enquiries:** [info@alacrity.agency](mailto:info@alacrity.agency)
+- **Careers:** [alacrity.agency/#/careers](https://www.alacrity.agency/#/careers)
+- **Contact:** [alacrity.agency/#/contact](https://www.alacrity.agency/#/contact)
+- **LinkedIn:** [linkedin.com/company/alacrity-agency](https://www.linkedin.com/company/alacrity-agency/)
+
+<br>
+
+<p align="center">
+  <sub>Machine speed, human decision.<br>Client and proprietary product source code is kept in private repositories. &copy; 2026 Alacrity Agency &middot; <a href="https://www.alacrity.agency/">alacrity.agency</a></sub>
+</p>
