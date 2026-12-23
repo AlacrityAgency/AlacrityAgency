@@ -10,8 +10,8 @@
 
 <p align="center">
   <a href="https://www.alacrity.agency/"><img src="https://img.shields.io/badge/Website-alacrity.agency-0B0E13?style=flat-square&labelColor=11151D" alt="Website"></a>
-  <a href="https://www.alacrity.agency/#/products"><img src="https://img.shields.io/badge/Platforms-Alchimist_%C2%B7_Flux_%C2%B7_AGEIS_%C2%B7_Relocate-0B0E13?style=flat-square&labelColor=11151D" alt="Flagship Platforms"></a>
-  <a href="https://www.alacrity.agency/#/catalog"><img src="https://img.shields.io/badge/Catalog-24_Solutions-0B0E13?style=flat-square&labelColor=11151D" alt="24-Item Solutions Catalog"></a>
+  <a href="https://alacrityagency.github.io/catalog/"><img src="https://img.shields.io/badge/Product_Catalog-Live_(FA_%2F_EN)-1E654B?style=flat-square&labelColor=11151D" alt="Live Product Catalog"></a>
+  <a href="https://github.com/AlacrityAgency/Flux"><img src="https://img.shields.io/badge/Open_Source-Flux_(Apache--2.0)-0B0E13?style=flat-square&labelColor=11151D" alt="Flux"></a>
   <a href="https://www.linkedin.com/company/alacrity-agency/"><img src="https://img.shields.io/badge/LinkedIn-Alacrity_Agency-0B0E13?style=flat-square&labelColor=11151D" alt="LinkedIn"></a>
   <a href="mailto:alacrity@alacrity.agency"><img src="https://img.shields.io/badge/Contact-alacrity%40alacrity.agency-0B0E13?style=flat-square&labelColor=11151D" alt="Email"></a>
 </p>
@@ -20,7 +20,7 @@
 
 **Alacrity upgrades legacy enterprise systems into fast, verified engines with zero operational downtime, explicit human governance, and 100% client code ownership.**
 
-No risky rip-and-replace. We attach cleanly to the databases and software you already run, verify every upgrade inside an isolated sandbox, and switch over module-by-module only after explicit human sign-off.
+Explore the complete bilingual portfolio in our **[Interactive Product Catalog →](https://alacrityagency.github.io/catalog/)** (themed after [alacrity.agency](https://www.alacrity.agency/), dark/light, Persian RTL & English LTR).
 
 <p align="center">
   <a href="https://www.alacrity.agency/#/walkthrough">
@@ -46,28 +46,57 @@ No risky rip-and-replace. We attach cleanly to the databases and software you al
   </picture>
 </p>
 
-## Core Strength: Alchimist Quant Suite
+## 01 · Alchimist Family (Quantitative & Trading Suite)
 
-Institutional multi-asset portfolio construction separated cleanly from hard-gated short-horizon execution, backed by custom CUDA kernels and cryptographic audit trails.
+`Alchimist` is Alacrity's quantitative and trading product family. `Shahin` is the commercial brand name of its execution product (`Alchimist Mercury`).
 
-| Module | Scope & Architecture | Verified Measurement |
+| Commercial Name | Technical / Former Name | Function | Visibility |
+| :--- | :--- | :--- | :--- |
+| **Alchimist Mercury** | `Shahin` | Multi-account order execution and desktop trading terminal (copy-trade, NTP sync, Ed25519 licensing) | Private ([Public Docs](https://github.com/AlacrityAgency/Shahin)) |
+| **Alchimist Aurum** | `FATMAN` | Institutional multi-asset portfolio analysis, risk budgeting, and Mean-CVaR-Variance optimization | Private |
+| **Alchimist Catalyst** | `LittleMan` | Short-horizon (≤ 3h) quantitative strategy research and paper-execution engine | Private |
+| **Alchimist Matrix** | `CrossMamba` | Time-series deep learning research infrastructure and fused Numba CUDA acceleration | Private |
+
+<sub><b>Scope caveats:</b> Historical backtest figures reflect past Iranian multi-asset dynamics and do not guarantee future profit. Alchimist Catalyst operates under a paper-simulation gate. More at <a href="https://alacrityagency.github.io/catalog/#alchimist">Product Catalog</a>.</sub>
+
+## 02–06 · Core Platforms & Internal Systems
+
+| Family | Product | Function | Visibility |
+| :--- | :--- | :--- | :--- |
+| **02 · Flux** | **[Flux](https://github.com/AlacrityAgency/Flux)** | Open-source (`Apache-2.0`) Agentic AI engineering engine: Tree-sitter RepoMap, RAG, memory, routing, parallel agents, surgical patches & rollback | **Public** |
+| **03 · SuppMe** | **SuppMe Enterprise Platform** | Patronage & support platform for creators, supporters, companies & admins with wallet, subscriptions, ledger, payments, transparency & SuppMe AI Suite | Private ([Demo](https://github.com/AlacrityAgency/suppme-demo)) |
+| **04 · Relocate** | **Relocate** & **Relocate v2** | Roadside assistance marketplace & live dispatch (intake, ETA dispatch, mission FSM, live tracking, payments & double-entry settlement) + v2 redesign | Private |
+| **05 · AGEIS** | **AGEIS** & **Aegis-Care** | Non-invasive multimodal assessment (`gait`, contactless `rPPG` vitals, audio) calibrated to personal baseline with operator final decision; industrial shift-readiness edition | Private |
+| **06 · Internal** | **Alacrity Company OS** | Internal operating system for teams, projects, operations, finance, calendar, docs, decisions & delivery tracking | Private |
+| **06 · Internal** | **Alacrity Mail** | Corporate email layer and communications panel connected to Company OS | Private |
+
+## 07 · Iran-15 Enterprise Suite
+
+Fifteen targeted enterprise modules covering forecasting, supply chain, finance, healthcare, contracts, fleet, HR, and B2B sales (maintained privately in `iran-15-enterprise-suite`):
+
+`P019` · `P071` · `P012` · `P022` · `P081` · `P031` · `P011` · `P086` · `P027` · `P024` · `P096` · `P043` · `P007` · `P063` · `P034`
+
+Inspect every module's domain and capability in the **[Iran-15 index on our Product Catalog →](https://alacrityagency.github.io/catalog/#iran-15)**.
+
+## 08 · Vertical Solutions & Projects
+
+| Solution | Function | Visibility |
 | :--- | :--- | :--- |
-| **FATMAN v1.0** | Multi-factor scoring, Black-Litterman views, Ledoit-Wolf shrinkage covariance, and exact Rockafellar-Uryasev Mean-CVaR-Variance (HiGHS Frank-Wolfe) with two-person maker-checker + 2FA treasury approval. | **185 real instruments**, 8 sectors, 108 real-data months (zero synthetic data). 59-month causal walk-forward OOS CAGR: **62.37% to 63.87%** (Toman nominal) across 5 horizons (1W to 1Y), net of costs, with strict L1 to L5 monotonicity. |
-| **LittleMan v2.2** | Short-horizon (`<= 3h`, zero overnight holds) hybrid `STATIC > ML > NN` execution terminal across 18 global Tier-1 instruments (4 classes, 7 correlation clusters). | `250ms` supervisor, Mahalanobis/PSI OOD breaker, `-2.0%` daily NAV kill-switch, `-6.0%` rolling drawdown halt, `Cancel-Then-Ack`, and WAL. *Status: Phase-1 / Paper Simulation Gate.* |
-| **CrossMamba CUDA** | Bi-Mamba encoder + causal decoder with fused Numba CUDA ZOH kernel and formal 11-architecture Persistence Illusion audit. | **`19ms / 256 sequences`** on `1,739,418` XAU/USD M1 candles, causal gradient leakage `< 10^-7`. |
-| **Sokan Core** | Audit, runtime, and retrieval backbone with SHA-256 hash-chained `DecisionLog` and MCP server. | `273` Python modules, **`352/353` unit/offline tests passing**, `740`-value GPU/CPU float equivalence, `21/21` `pass@5` RAG probes. |
+| **Siaq ERP** | ERP blueprint & implementation for distribution, orders, inventory, invoicing, collections & reconciliation | Private |
+| **Sciencinnov STEM Academy** | STEM education platform, lightweight Flask edition & interactive 3D virtual chemistry lab | Private |
+| **GameLand** | Interactive gaming and gamified learning solution | Private |
+| **Nejati Air-Gapped BIM/BI** | Isolated air-gapped enterprise 4D/5D BIM and Business Intelligence portal | Private |
+| **[Match Monitor](https://github.com/AlacrityAgency/match-monitor)** | Real-time event/data monitoring, structured SQLite/Room storage & AI analysis platform | **Public** |
+| **Eitaa Mini-Apps** | Suite of four mini-apps: `BilitYar`, `Fatman Eitaa`, `SandoghYar`, and `SefareshYar` | Private |
+| **Taraz** | Messenger and accounting interactive demo | Private |
 
-<sub><b>Scope caveats:</b> FATMAN nominal Toman figures reflect historical Iranian multi-asset dynamics and do not guarantee future profit. LittleMan v2.2 is in Phase-1 / Paper Simulation Gate and guarantees zero financial return. More at <a href="https://www.alacrity.agency/#/products/alchimist">alacrity.agency/#/products/alchimist</a>.</sub>
-
-## Flagship Platforms
-
-| Platform | Stack & Status | Verified Benchmarks |
-| :--- | :--- | :--- |
-| **[Flux v0.7.0](https://github.com/AlacrityAgency/Flux)** | Open-source (`Apache-2.0`) agentic engineering & parallel multi-agent orchestrator (`Python 3.12 + FastAPI + Tree-sitter`). Read-only `Plan` vs. 1-click approved `Act`, self-healing verification, Shadow Git rollback. | 14-language PageRank AST `RepoMap`: `244,707 -> 1,824` tokens (**99.25% cut / 134.16x** in `9.49ms`). Surgical `<flux-edit>`: **179.4x faster** (`14,532 -> 81` output tokens). **100/100** paired-trial accuracy (`0.0%` FAR vs `38.75%` raw baseline). `363.8ms` rollback. |
-| **AGEIS v1.0.3 & Aegis-Care** | Contactless multimodal baseline-deviation desktop platform (Windows x64 Electron + frozen Python 3.12 + NVIDIA RTX GPU with auto-CPU failover). Dual-view 3D gait, `CHROM-rPPG`, vocal DSP, 7-page Persian operator console. | Delivered to a national public-sector organization (`1404 / 2025`): `311 MB` SHA-256 installer, `39` automated tests, zero raw audio/video stored in normal capture, Windows DACL, mutual HMAC IPC. *Not a lie, intent, or contraband detector; 100% operator decision.* |
-| **Relocate v1.0.0** | Real-time spatial dispatch & ACID double-entry financial settlement monolith (`Node.js 22 + ACID SQLite WAL`). `<90s` intake, 10-state Mission FSM with 4-digit customer PIN, unbuffered SSE tracking. | 5-factor live-traffic ETA dispatch (`5km` to `25km`, 7 eligibility gates), `Sum(Debits) == Sum(Credits)` kernel invariant, ZarinPal v4, `<3s` Kavenegar OTP, **`52` OpenAPI 3.0 endpoints**, `6` responsive web consoles. |
-
-Explore the full [24-item Enterprise, AI R&D & Industry Capability Catalog](https://www.alacrity.agency/#/catalog) or inspect all platform details at [alacrity.agency/#/products](https://www.alacrity.agency/#/products).
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+    <img src="assets/divider-dark.svg" alt="" width="100%">
+  </picture>
+</p>
 
 ## How We Build & Ownership Guarantee
 
@@ -80,27 +109,19 @@ Explore the full [24-item Enterprise, AI R&D & Industry Capability Catalog](http
 | `05` | **Improve** | Measure latency, drift, accuracy, and operational outcomes in production | Ongoing |
 
 - **Mutual NDA & Capability Fit Gate:** Mutual NDA before repository or database access; explicit technical fit assessment in 3 to 5 business days before contract commitment.
-- **100% IP & Source Ownership:** Full code handover, Docker containers, automated tests, runbooks, and `364ms`-class shadow rollback paths with zero vendor lock-in.
-- **Decision Principles:** Deep work over visible busyness · Ownership over hand-offs · Evidence over hierarchy · AI executes repeatable work; humans keep judgment, accountability, and final authority.
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-    <img src="assets/divider-dark.svg" alt="" width="100%">
-  </picture>
-</p>
+- **100% IP & Source Ownership:** Full code handover, Docker containers, automated tests, runbooks, and shadow rollback paths with zero vendor lock-in.
 
 ## Selected Public Repositories
 
 | Repository | Focus |
 | :--- | :--- |
+| **[catalog](https://github.com/AlacrityAgency/catalog)** | Interactive bilingual (`FA/EN`) product catalog themed after `alacrity.agency` ([Live Site](https://alacrityagency.github.io/catalog/)). |
 | **[Flux](https://github.com/AlacrityAgency/Flux)** | Open-source (`Apache-2.0`) agentic engineering engine (`Python`): Tree-sitter RepoMap, Plan/Act mode, self-healing loops, shadow Git checkpoints, parallel worktrees. |
-| **[flux_v2](https://github.com/AlacrityAgency/flux_v2)** | Three-stage Architect-Worker-Advisor workflow skill for Antigravity (`PowerShell`). |
+| **[Shahin](https://github.com/AlacrityAgency/Shahin)** | Public documentation and overview for **Alchimist Mercury** (`Shahin`) trading & copy-trade terminal. |
+| **[match-monitor](https://github.com/AlacrityAgency/match-monitor)** | Kotlin Android client for real-time structured monitoring and analysis. |
+| **[suppme-demo](https://github.com/AlacrityAgency/suppme-demo)** | Live interactive frontend demo for the SuppMe platform (`Vue 3 + Quasar + TypeScript`). |
 | **[alacrity-web3d-showcases](https://github.com/AlacrityAgency/alacrity-web3d-showcases)** | WebGL2 GLSL and editorial 3D portfolio showcases (`Atelier Vera` and `Kronos Motorwerk`). |
-| **[Shahin](https://github.com/AlacrityAgency/Shahin)** | Trading, fast order execution, and copy-trade terminal documentation. |
-| **[kalam-torob](https://github.com/AlacrityAgency/kalam-torob)** | Shopping assistant UI, location-aware store recommendation, comparison, and PWA workflows. |
-| **[RadarBazi](https://github.com/AlacrityAgency/RadarBazi)** | Kotlin Android client repository. |
+| **[flux_v2](https://github.com/AlacrityAgency/flux_v2)** | Three-stage Architect-Worker-Advisor workflow skill for Antigravity. |
 
 ## Leadership & Engineering Team
 
@@ -116,10 +137,9 @@ Explore the full [24-item Enterprise, AI R&D & Industry Capability Catalog](http
 Tell us about the systems you run today and the bottleneck you want removed. We reply within two working days.
 
 - **Website:** [www.alacrity.agency](https://www.alacrity.agency/)
+- **Product Catalog:** [alacrityagency.github.io/catalog](https://alacrityagency.github.io/catalog/)
 - **Projects & Partnerships:** [alacrity@alacrity.agency](mailto:alacrity@alacrity.agency)
 - **General Enquiries:** [info@alacrity.agency](mailto:info@alacrity.agency)
-- **Careers:** [alacrity.agency/#/careers](https://www.alacrity.agency/#/careers)
-- **Contact:** [alacrity.agency/#/contact](https://www.alacrity.agency/#/contact)
 - **LinkedIn:** [linkedin.com/company/alacrity-agency](https://www.linkedin.com/company/alacrity-agency/)
 
 <br>
